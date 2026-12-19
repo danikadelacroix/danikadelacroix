@@ -81,6 +81,7 @@ def build_info(st, P):
     rows.append(kv("Shell:", [("Python", val), (", ", mut), ("FastAPI", val), (", ", mut), ("React", val)]))
     rows.append(kv("Solver:", "OR-Tools CP-SAT"))
     rows.append(kv("Models:", [("Claude", val), (", ", mut), ("Qwen2.5 (DPO)", val)]))
+    rows.append(kv("Quest:", [("find a team to ship with", val), (" · ", mut), ("full-time", P["green"])]))
     rows.append([])
     rows.append(rule("Projects"))
     for r in st["recent"][:4]:

@@ -30,6 +30,18 @@ I build AI systems that have to work in production: multi-agent operations desks
   A Slack-native multi-agent triage engine. Automates Tier 1 enterprise support by assessing ticket severity, routing requests, and resolving FAQs via RAG.
 <!-- recent ends -->
 
+```
+┌─ New quest available ────────────────────────────────────┐
+│  Title     Entry-level engineer, full-time               │
+│  Objective Join a team that ships AI systems to real     │
+│            users, and keep shipping                      │
+│  Loadout   Python · FastAPI · agents · RAG · LLM infra   │
+│  Reward    One engineer who finishes things (see above)  │
+│  Status    Open                                          │
+└──────────────────────────────────────────────────────────┘
+```
+[Accept quest](https://www.linkedin.com/in/anushka-rajput-ba7b942a2) · or play a round below first, no pressure
+
 <!-- game starts -->
 ### Guess the next token
 
