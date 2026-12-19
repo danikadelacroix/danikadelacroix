@@ -1,5 +1,17 @@
 {
-  "current": 1,
-  "last": null,
-  "leaderboard": {}
+  "current": 2,
+  "last": {
+    "author": "danikadelacroix",
+    "prompt_id": 1,
+    "guess": "question",
+    "answer": "question",
+    "correct": true,
+    "source": "Hamlet"
+  },
+  "leaderboard": {
+    "danikadelacroix": {
+      "guesses": 1,
+      "correct": 1
+    }
+  }
 }
