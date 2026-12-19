@@ -83,7 +83,7 @@ def commits_all_time(created_at):
 
 def main():
     u = base()
-    repos = [r for r in u["repositories"]["nodes"] if not r["isArchived"]]
+    repos = [r for r in u["repositories"]["nodes"] if not r["isArchived"] and r["name"] != USER]
     lang_bytes = {}
     for r in repos:
         for e in r["languages"]["edges"]:

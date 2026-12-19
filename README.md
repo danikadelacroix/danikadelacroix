@@ -16,8 +16,6 @@ I build AI systems that have to work in production: multi-agent operations desks
 <!-- recent starts -->
 ### Recently pushed
 
-- [danikadelacroix](https://github.com/danikadelacroix/danikadelacroix) · 2026-12-19  
-  Profile README: neofetch card, agent-readable files, a playable next-token game
 - [kinshift](https://github.com/danikadelacroix/kinshift) · 2026-12-19  
   AI operations desk for home-care agencies: four agents that cover cancelled shifts, answer families, screen caregivers and check in on care.
 - [tallyup-books](https://github.com/danikadelacroix/tallyup-books) · 2026-12-17  
@@ -28,6 +26,8 @@ I build AI systems that have to work in production: multi-agent operations desks
   High-concurrency reverse proxy with semantic caching and cost-aware routing for LLM infrastructure
 - [schema-DPO](https://github.com/danikadelacroix/schema-DPO) · 2026-07-12  
   DPO-based preference alignment for strict JSON schema adherence and faithfulness-under-contradiction in structured information extraction
+- [L1-Triage-engine](https://github.com/danikadelacroix/L1-Triage-engine) · 2026-05-05  
+  A Slack-native multi-agent triage engine. Automates Tier 1 enterprise support by assessing ticket severity, routing requests, and resolving FAQs via RAG.
 <!-- recent ends -->
 
 <!-- game starts -->
