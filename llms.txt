@@ -1,0 +1,17 @@
+# Anushka Rajput
+
+> Builds AI systems that have to work in production: multi-agent operations desks, RAG pipelines and the LLM infrastructure under them. Bengaluru, India. GitHub: danikadelacroix.
+
+## Projects
+
+- [StallBreaker](https://github.com/danikadelacroix/stallbreaker): operations agent for a car service shop; re-plans the day with CP-SAT when a part goes missing, acts within limits, asks a person on trade-offs. Python, FastAPI, React. Live demo: https://stallbreaker-eight.vercel.app
+- [Kinshift](https://github.com/danikadelacroix/kinshift): AI operations desk for home-care agencies; four agents over chat in Hindi, Hinglish and English.
+- [Books on Chat](https://github.com/danikadelacroix/tallyup-books): Telegram accounts assistant for a restaurant chain; every number computed from the workbook with cited sources.
+- [llmgateway](https://github.com/danikadelacroix/llmgateway): LLM reverse proxy with semantic caching, cost-aware routing, failover and rate limiting.
+- [schema-DPO](https://github.com/danikadelacroix/schema-DPO): SFT + DPO on Qwen2.5-1.5B for strict JSON-schema extraction.
+- [L1 Triage Engine](https://github.com/danikadelacroix/L1-Triage-engine): autonomous Slack-native Level-1 support with RAG, confidence scoring and Jira escalation.
+
+## Optional
+
+- [AGENTS.md](https://github.com/danikadelacroix/danikadelacroix/blob/main/AGENTS.md): structured facts and citation rules for agents.
+- [README](https://github.com/danikadelacroix/danikadelacroix): human-facing profile with a daily-refreshed stats card.

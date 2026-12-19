@@ -1,0 +1,141 @@
+{
+  "fetched_at": "2026-12-19T17:54:06+00:00",
+  "created_at": "2024-02-27T14:39:15Z",
+  "followers": 0,
+  "repos": 18,
+  "stars": 0,
+  "commits_total": 342,
+  "contributions_last_year": 275,
+  "languages": [
+    {
+      "name": "Python",
+      "pct": 79.2
+    },
+    {
+      "name": "TypeScript",
+      "pct": 14.7
+    },
+    {
+      "name": "CSS",
+      "pct": 4.1
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": 0.9
+    },
+    {
+      "name": "JavaScript",
+      "pct": 0.5
+    },
+    {
+      "name": "C++",
+      "pct": 0.3
+    },
+    {
+      "name": "Shell",
+      "pct": 0.1
+    },
+    {
+      "name": "Dockerfile",
+      "pct": 0.1
+    }
+  ],
+  "recent": [
+    {
+      "name": "kinshift",
+      "url": "https://github.com/danikadelacroix/kinshift",
+      "description": "AI operations desk for home-care agencies: four agents that cover cancelled shifts, answer families, screen caregivers and check in on care.",
+      "pushed_at": "2026-12-19",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "tallyup-books",
+      "url": "https://github.com/danikadelacroix/tallyup-books",
+      "description": "Accounts assistant for a restaurant chain on Telegram: ask about the books in plain words, every number checked against the sheet.",
+      "pushed_at": "2026-12-17",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "stallbreaker",
+      "url": "https://github.com/danikadelacroix/stallbreaker",
+      "description": "AI operations agent for a car service shop: when a part goes missing it picks the source, re-plans the day with CP-SAT, acts within limits and keeps the customer informed",
+      "pushed_at": "2026-12-14",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "llmgateway",
+      "url": "https://github.com/danikadelacroix/llmgateway",
+      "description": "High-concurrency reverse proxy with semantic caching and cost-aware routing for LLM infrastructure",
+      "pushed_at": "2026-08-28",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "cdn-lite",
+      "url": "https://github.com/danikadelacroix/cdn-lite",
+      "description": null,
+      "pushed_at": "2026-08-22",
+      "language": "C++",
+      "release": null
+    },
+    {
+      "name": "schema-DPO",
+      "url": "https://github.com/danikadelacroix/schema-DPO",
+      "description": "DPO-based preference alignment for strict JSON schema adherence and faithfulness-under-contradiction in structured information extraction",
+      "pushed_at": "2026-07-12",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "banking-churn-prediction",
+      "url": "https://github.com/danikadelacroix/banking-churn-prediction",
+      "description": null,
+      "pushed_at": "2026-05-24",
+      "language": "Jupyter Notebook",
+      "release": null
+    },
+    {
+      "name": "L1-Triage-engine",
+      "url": "https://github.com/danikadelacroix/L1-Triage-engine",
+      "description": "A Slack-native multi-agent triage engine. Automates Tier 1 enterprise support by assessing ticket severity, routing requests, and resolving FAQs via RAG.",
+      "pushed_at": "2026-05-05",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "Agentic-Ticket-Generation",
+      "url": "https://github.com/danikadelacroix/Agentic-Ticket-Generation",
+      "description": null,
+      "pushed_at": "2025-08-17",
+      "language": "JavaScript",
+      "release": null
+    },
+    {
+      "name": "Smart-Resume-Assistant",
+      "url": "https://github.com/danikadelacroix/Smart-Resume-Assistant",
+      "description": null,
+      "pushed_at": "2025-07-15",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "Flask-OpenCV-Object-Measure",
+      "url": "https://github.com/danikadelacroix/Flask-OpenCV-Object-Measure",
+      "description": null,
+      "pushed_at": "2025-06-11",
+      "language": "Python",
+      "release": null
+    },
+    {
+      "name": "OMR",
+      "url": "https://github.com/danikadelacroix/OMR",
+      "description": null,
+      "pushed_at": "2025-06-11",
+      "language": "Python",
+      "release": null
+    }
+  ]
+}

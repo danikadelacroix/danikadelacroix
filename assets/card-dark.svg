@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="529" viewBox="0 0 758 529" role="img" aria-label="neofetch-style profile card for Anushka Rajput">
+<style>.t{font-family:'Fira Code','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;white-space:pre;}</style>
+<rect x="1" y="1" width="756" height="527" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
+<clipPath id="w"><rect x="1" y="1" width="756" height="527" rx="12"/></clipPath>
+<g clip-path="url(#w)"><rect x="0" y="0" width="758" height="38" fill="#181825"/></g>
+<circle cx="24" cy="19.0" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="19.0" r="6" fill="#febc2e"/>
+<circle cx="64" cy="19.0" r="6" fill="#28c840"/>
+<text y="23.68" class="t"><tspan x="312.7" fill="#6c7086">anushka@github: ~</tspan></text>
+<text y="171.0" class="t"><tspan x="24.0" fill="#585b70">        </tspan><tspan x="86.4" fill="#a6adc8">╭──────────────╮</tspan></text>
+<text y="188.0" class="t"><tspan x="24.0" fill="#585b70">        </tspan><tspan x="86.4" fill="#a6adc8">│  ╭────────╮  │</tspan></text>
+<text y="205.0" class="t"><tspan x="24.0" fill="#585b70">        </tspan><tspan x="86.4" fill="#a6adc8">│  │ </tspan><tspan x="125.4" fill="#cba6f7">◉    ◉ </tspan><tspan x="180.0" fill="#a6adc8">│  │</tspan></text>
+<text y="222.0" class="t"><tspan x="24.0" fill="#585b70">        </tspan><tspan x="86.4" fill="#a6adc8">│  │   ──   │  │</tspan></text>
+<text y="239.0" class="t"><tspan x="24.0" fill="#585b70">        </tspan><tspan x="86.4" fill="#a6adc8">│  ╰────────╯  │</tspan></text>
+<text y="256.0" class="t"><tspan x="24.0" fill="#585b70">   </tspan><tspan x="47.4" fill="#a6adc8">╭────┤  </tspan><tspan x="109.8" fill="#cba6f7">▪  ▪  ▪  ▪  </tspan><tspan x="203.4" fill="#a6adc8">├────╮</tspan></text>
+<text y="273.0" class="t"><tspan x="24.0" fill="#585b70">   </tspan><tspan x="47.4" fill="#a6adc8">│    ╰──────┬───────╯    │</tspan></text>
+<text y="290.0" class="t"><tspan x="24.0" fill="#585b70">   </tspan><tspan x="47.4" fill="#a6adc8">│      ╭────┴────╮       │</tspan></text>
+<text y="307.0" class="t"><tspan x="24.0" fill="#585b70">   </tspan><tspan x="47.4" fill="#a6adc8">╰──────┤ </tspan><tspan x="117.6" fill="#cba6f7">&gt; </tspan><tspan x="133.2" fill="#585b70">agent</tspan><tspan x="172.2" fill="#cba6f7">_</tspan><tspan x="180.0" fill="#a6adc8">├───────╯</tspan></text>
+<text y="324.0" class="t"><tspan x="24.0" fill="#585b70">          </tspan><tspan x="102.0" fill="#a6adc8">│   </tspan><tspan x="133.2" fill="#585b70">run</tspan><tspan x="156.6" fill="#cba6f7">() </tspan><tspan x="180.0" fill="#a6adc8">│</tspan></text>
+<text y="341.0" class="t"><tspan x="24.0" fill="#585b70">          </tspan><tspan x="102.0" fill="#a6adc8">╰────┬────╯</tspan></text>
+<text y="358.0" class="t"><tspan x="24.0" fill="#585b70">           </tspan><tspan x="109.8" fill="#a6adc8">╭───┴───╮</tspan></text>
+<text y="375.0" class="t"><tspan x="24.0" fill="#585b70">           </tspan><tspan x="109.8" fill="#a6adc8">│ </tspan><tspan x="125.4" fill="#cba6f7">▮ ▮ ▮ </tspan><tspan x="172.2" fill="#a6adc8">│</tspan></text>
+<text y="392.0" class="t"><tspan x="24.0" fill="#585b70">           </tspan><tspan x="109.8" fill="#a6adc8">╰───────╯</tspan></text>
+<text y="69.0" class="t"><tspan x="281.4" fill="#a6e3a1">anushka</tspan><tspan x="336.0" fill="#6c7086">@</tspan><tspan x="343.8" fill="#a6e3a1">github</tspan><tspan x="390.6" fill="#cdd6f4"> </tspan><tspan x="398.4" fill="#6c7086">───────────────────────────────────────────</tspan></text>
+<text y="86.0" class="t"><tspan x="281.4" fill="#89b4fa">Host:</tspan><tspan x="320.4" fill="#cdd6f4"> </tspan><tspan x="328.2" fill="#6c7086">···································</tspan><tspan x="601.2" fill="#cdd6f4"> </tspan><tspan x="609.0" fill="#cdd6f4">Bengaluru, India</tspan></text>
+<text y="103.0" class="t"><tspan x="281.4" fill="#89b4fa">Kernel:</tspan><tspan x="336.0" fill="#cdd6f4"> </tspan><tspan x="343.8" fill="#6c7086">············</tspan><tspan x="437.4" fill="#cdd6f4"> </tspan><tspan x="445.2" fill="#cdd6f4">AI systems · agents · RAG · LLM infra</tspan></text>
+<text y="120.0" class="t"><tspan x="281.4" fill="#89b4fa">Uptime:</tspan><tspan x="336.0" fill="#cdd6f4"> </tspan><tspan x="343.8" fill="#6c7086">·······················</tspan><tspan x="523.2" fill="#cdd6f4"> </tspan><tspan x="531.0" fill="#cdd6f4">2 years, 9 months, 22 days</tspan></text>
+<text y="137.0" class="t"><tspan x="281.4" fill="#89b4fa">Shell:</tspan><tspan x="328.2" fill="#cdd6f4"> </tspan><tspan x="336.0" fill="#6c7086">····························</tspan><tspan x="554.4" fill="#cdd6f4"> </tspan><tspan x="562.2" fill="#cdd6f4">Python</tspan><tspan x="609.0" fill="#6c7086">, </tspan><tspan x="624.6" fill="#cdd6f4">FastAPI</tspan><tspan x="679.2" fill="#6c7086">, </tspan><tspan x="694.8" fill="#cdd6f4">React</tspan></text>
+<text y="154.0" class="t"><tspan x="281.4" fill="#89b4fa">Solver:</tspan><tspan x="336.0" fill="#cdd6f4"> </tspan><tspan x="343.8" fill="#6c7086">··································</tspan><tspan x="609.0" fill="#cdd6f4"> </tspan><tspan x="616.8" fill="#cdd6f4">OR-Tools CP-SAT</tspan></text>
+<text y="171.0" class="t"><tspan x="281.4" fill="#89b4fa">Models:</tspan><tspan x="336.0" fill="#cdd6f4"> </tspan><tspan x="343.8" fill="#6c7086">····························</tspan><tspan x="562.2" fill="#cdd6f4"> </tspan><tspan x="570.0" fill="#cdd6f4">Claude</tspan><tspan x="616.8" fill="#6c7086">, </tspan><tspan x="632.4" fill="#cdd6f4">Qwen2.5 (DPO)</tspan></text>
+<text y="205.0" class="t"><tspan x="281.4" fill="#6c7086">─ </tspan><tspan x="297.0" fill="#cba6f7">Projects</tspan><tspan x="359.4" fill="#cdd6f4"> </tspan><tspan x="367.2" fill="#6c7086">───────────────────────────────────────────────</tspan></text>
+<text y="222.0" class="t"><tspan x="281.4" fill="#89b4fa">kinshift:</tspan><tspan x="351.6" fill="#cdd6f4"> </tspan><tspan x="359.4" fill="#6c7086">·····································</tspan><tspan x="648.0" fill="#cdd6f4"> </tspan><tspan x="655.8" fill="#a6adc8">2026-12-19</tspan></text>
+<text y="239.0" class="t"><tspan x="281.4" fill="#89b4fa">tallyup-books:</tspan><tspan x="390.6" fill="#cdd6f4"> </tspan><tspan x="398.4" fill="#6c7086">································</tspan><tspan x="648.0" fill="#cdd6f4"> </tspan><tspan x="655.8" fill="#a6adc8">2026-12-17</tspan></text>
+<text y="256.0" class="t"><tspan x="281.4" fill="#89b4fa">stallbreaker:</tspan><tspan x="382.8" fill="#cdd6f4"> </tspan><tspan x="390.6" fill="#6c7086">·································</tspan><tspan x="648.0" fill="#cdd6f4"> </tspan><tspan x="655.8" fill="#a6adc8">2026-12-14</tspan></text>
+<text y="273.0" class="t"><tspan x="281.4" fill="#89b4fa">llmgateway:</tspan><tspan x="367.2" fill="#cdd6f4"> </tspan><tspan x="375.0" fill="#6c7086">···································</tspan><tspan x="648.0" fill="#cdd6f4"> </tspan><tspan x="655.8" fill="#a6adc8">2026-08-28</tspan></text>
+<text y="307.0" class="t"><tspan x="281.4" fill="#6c7086">─ </tspan><tspan x="297.0" fill="#cba6f7">Languages</tspan><tspan x="367.2" fill="#cdd6f4"> </tspan><tspan x="375.0" fill="#6c7086">──────────────────────────────────────────────</tspan></text>
+<text y="324.0" class="t"><tspan x="281.4" fill="#f38ba8">████████████████████████████████████████████</tspan><tspan x="624.6" fill="#fab387">████████</tspan><tspan x="687.0" fill="#f9e2af">██</tspan><tspan x="702.6" fill="#a6e3a1">█</tspan><tspan x="710.4" fill="#94e2d5">█</tspan></text>
+<text y="341.0" class="t"><tspan x="281.4" fill="#f38ba8">● </tspan><tspan x="297.0" fill="#a6adc8">Python 79%  </tspan><tspan x="390.6" fill="#fab387">● </tspan><tspan x="406.2" fill="#a6adc8">TypeScript 15%  </tspan><tspan x="531.0" fill="#f9e2af">● </tspan><tspan x="546.6" fill="#a6adc8">CSS 4%  </tspan></text>
+<text y="375.0" class="t"><tspan x="281.4" fill="#6c7086">─ </tspan><tspan x="297.0" fill="#cba6f7">GitHub</tspan><tspan x="343.8" fill="#cdd6f4"> </tspan><tspan x="351.6" fill="#6c7086">─────────────────────────────────────────────────</tspan></text>
+<text y="392.0" class="t"><tspan x="281.4" fill="#89b4fa">Repos:</tspan><tspan x="328.2" fill="#cdd6f4"> </tspan><tspan x="336.0" fill="#6c7086">················································</tspan><tspan x="710.4" fill="#cdd6f4"> </tspan><tspan x="718.2" fill="#cdd6f4">18</tspan></text>
+<text y="409.0" class="t"><tspan x="281.4" fill="#89b4fa">Stars:</tspan><tspan x="328.2" fill="#cdd6f4"> </tspan><tspan x="336.0" fill="#6c7086">···············································</tspan><tspan x="702.6" fill="#cdd6f4"> </tspan><tspan x="710.4" fill="#f9e2af">★ </tspan><tspan x="726.0" fill="#f9e2af">0</tspan></text>
+<text y="426.0" class="t"><tspan x="281.4" fill="#89b4fa">Commits:</tspan><tspan x="343.8" fill="#cdd6f4"> </tspan><tspan x="351.6" fill="#6c7086">·············································</tspan><tspan x="702.6" fill="#cdd6f4"> </tspan><tspan x="710.4" fill="#cdd6f4">342</tspan></text>
+<text y="443.0" class="t"><tspan x="281.4" fill="#89b4fa">Last 365 days:</tspan><tspan x="390.6" fill="#cdd6f4"> </tspan><tspan x="398.4" fill="#6c7086">·························</tspan><tspan x="593.4" fill="#cdd6f4"> </tspan><tspan x="601.2" fill="#cdd6f4">275 contributions</tspan></text>
+<text y="460.0" class="t"><tspan x="281.4" fill="#89b4fa">Followers:</tspan><tspan x="359.4" fill="#cdd6f4"> </tspan><tspan x="367.2" fill="#6c7086">·············································</tspan><tspan x="718.2" fill="#cdd6f4"> </tspan><tspan x="726.0" fill="#cdd6f4">0</tspan></text>
+<rect x="281.4" y="481.0" width="23.4" height="13.6" fill="#f38ba8"/>
+<rect x="304.8" y="481.0" width="23.4" height="13.6" fill="#fab387"/>
+<rect x="328.2" y="481.0" width="23.4" height="13.6" fill="#f9e2af"/>
+<rect x="351.6" y="481.0" width="23.4" height="13.6" fill="#a6e3a1"/>
+<rect x="375.0" y="481.0" width="23.4" height="13.6" fill="#94e2d5"/>
+<rect x="398.4" y="481.0" width="23.4" height="13.6" fill="#89b4fa"/>
+<rect x="421.8" y="481.0" width="23.4" height="13.6" fill="#cba6f7"/>
+<rect x="445.2" y="481.0" width="23.4" height="13.6" fill="#f5c2e7"/>
+<text y="521" class="t"><tspan x="578.0" fill="#6c7086">refreshed 2026-12-19</tspan></text>
+</svg>
