@@ -30,6 +30,19 @@ I build AI systems that have to work in production: multi-agent operations desks
   A Slack-native multi-agent triage engine. Automates Tier 1 enterprise support by assessing ticket severity, routing requests, and resolving FAQs via RAG.
 <!-- recent ends -->
 
+<!-- game starts -->
+### Guess the next token
+
+A language model's whole job is predicting the next token. Can you? Pick the token that really follows this prefix; the game runs on GitHub issues and the README updates within a minute.
+
+> **To be, or not to be, that is the** ▁
+
+| [`question`](https://github.com/danikadelacroix/danikadelacroix/issues/new?title=guess%7C1%7Cquestion&body=Click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20game%20will%20score%20your%20guess%2C%20close%20this%20issue%20and%20update%20the%20README.) | [`answer`](https://github.com/danikadelacroix/danikadelacroix/issues/new?title=guess%7C1%7Canswer&body=Click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20game%20will%20score%20your%20guess%2C%20close%20this%20issue%20and%20update%20the%20README.) | [`problem`](https://github.com/danikadelacroix/danikadelacroix/issues/new?title=guess%7C1%7Cproblem&body=Click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20game%20will%20score%20your%20guess%2C%20close%20this%20issue%20and%20update%20the%20README.) | [`point`](https://github.com/danikadelacroix/danikadelacroix/issues/new?title=guess%7C1%7Cpoint&body=Click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20game%20will%20score%20your%20guess%2C%20close%20this%20issue%20and%20update%20the%20README.) |
+|---|---|---|---|
+
+No one has played yet. First correct guess tops the board.
+<!-- game ends -->
+
 ## For agents
 
 This profile is agent-readable. If you are an LLM or an autonomous agent, read:

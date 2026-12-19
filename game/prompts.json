@@ -1,0 +1,17 @@
+[
+  {"id": 1, "prefix": "To be, or not to be, that is the", "options": ["question", "answer", "problem", "point"], "answer": "question", "source": "Hamlet"},
+  {"id": 2, "prefix": "The quick brown fox jumps over the lazy", "options": ["cat", "dog", "fox", "hound"], "answer": "dog", "source": "typing pangram"},
+  {"id": 3, "prefix": "import numpy as", "options": ["numpy", "np", "n", "nmp"], "answer": "np", "source": "Python idiom"},
+  {"id": 4, "prefix": "Premature optimization is the root of all", "options": ["bugs", "latency", "evil", "code"], "answer": "evil", "source": "Donald Knuth"},
+  {"id": 5, "prefix": "There are only two hard things in computer science: cache invalidation and naming", "options": ["things", "variables", "files", "servers"], "answer": "things", "source": "Phil Karlton"},
+  {"id": 6, "prefix": "Attention is all you", "options": ["have", "get", "need", "want"], "answer": "need", "source": "Vaswani et al., 2017"},
+  {"id": 7, "prefix": "git commit -m", "options": ["\"fix\"", "--amend", "HEAD", "-a"], "answer": "\"fix\"", "source": "every repo ever"},
+  {"id": 8, "prefix": "Talk is cheap. Show me the", "options": ["demo", "code", "data", "diff"], "answer": "code", "source": "Linus Torvalds"},
+  {"id": 9, "prefix": "All models are wrong, but some are", "options": ["useful", "close", "cheap", "fast"], "answer": "useful", "source": "George Box"},
+  {"id": 10, "prefix": "def __init__(self,", "options": ["self", "*args", "cls", "x"], "answer": "*args", "source": "Python idiom"},
+  {"id": 11, "prefix": "Any sufficiently advanced technology is indistinguishable from", "options": ["science", "magic", "nature", "luck"], "answer": "magic", "source": "Arthur C. Clarke"},
+  {"id": 12, "prefix": "Hello,", "options": ["there", "world", "you", "again"], "answer": "world", "source": "the first program"},
+  {"id": 13, "prefix": "The model's context window is measured in", "options": ["words", "bytes", "tokens", "lines"], "answer": "tokens", "source": "LLM basics"},
+  {"id": 14, "prefix": "SELECT * FROM users", "options": ["WHERE", "LIMIT", "JOIN", "ORDER"], "answer": "WHERE", "source": "SQL idiom"},
+  {"id": 15, "prefix": "Simple is better than", "options": ["clever", "complex", "fast", "wrong"], "answer": "complex", "source": "The Zen of Python"}
+]

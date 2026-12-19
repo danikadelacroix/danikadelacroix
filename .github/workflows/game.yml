@@ -1,0 +1,61 @@
+name: game
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One move at a time so two guesses never race on the push.
+concurrency:
+  group: game
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'guess|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Score the guess
+        id: score
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          set +e
+          msg=$(python3 game/play.py --issue-title "$ISSUE_TITLE" --author "$AUTHOR" 2>err.txt)
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          case "$code" in
+            0) echo "msg=$msg" >> "$GITHUB_OUTPUT" ;;
+            2) echo "msg=That title is not a valid guess. Use the links in the README." >> "$GITHUB_OUTPUT" ;;
+            3) echo "msg=Someone played that prompt before you. The README now shows the next one; try again." >> "$GITHUB_OUTPUT" ;;
+            *) cat err.txt; exit "$code" ;;
+          esac
+
+      - name: Commit the move
+        if: steps.score.outputs.code == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game/state.json
+          git commit -m "game: move by @${{ github.event.issue.user.login }} (#${{ github.event.issue.number }})"
+          git push
+
+      - name: Close the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MSG: ${{ steps.score.outputs.msg }}
+        run: |
+          gh issue close "${{ github.event.issue.number }}" \
+            --repo "${{ github.repository }}" \
+            --comment "$MSG
+
+          Back to [the game](https://github.com/${{ github.repository }}#guess-the-next-token)."
