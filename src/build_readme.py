@@ -27,7 +27,6 @@ def main():
 
     stats = [
         f"- Public repositories: {st['repos']}",
-        f"- Stars received: {st['stars']}",
         f"- Commits (all time, public): {st['commits_total']:,}",
         f"- Contributions in the last 365 days: {st['contributions_last_year']:,}",
         "- Languages by bytes: " + ", ".join(f"{l['name']} {l['pct']:.0f}%" for l in st["languages"][:5]),

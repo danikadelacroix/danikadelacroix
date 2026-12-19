@@ -53,7 +53,6 @@
 
 <!-- stats starts -->
 - Public repositories: 19
-- Stars received: 0
 - Commits (all time, public): 345
 - Contributions in the last 365 days: 280
 - Languages by bytes: Python 79%, TypeScript 15%, CSS 4%, Jupyter Notebook 1%, JavaScript 0%

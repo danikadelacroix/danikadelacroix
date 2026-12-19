@@ -105,13 +105,6 @@ def build_info(st, P):
         legend += [("● ", P[SWATCH[i % len(SWATCH)]]), (item + "  ", P["dim"])]
         used += 2 + len(item) + 2
     rows.append(legend)
-    rows.append([])
-    rows.append(rule("GitHub"))
-    rows.append(kv("Repos:", f"{st['repos']:,}"))
-    rows.append(kv("Stars:", [("★ ", P["yellow"]), (f"{st['stars']:,}", P["yellow"])]))
-    rows.append(kv("Commits:", f"{st['commits_total']:,}"))
-    rows.append(kv("Last 365 days:", f"{st['contributions_last_year']:,} contributions"))
-    rows.append(kv("Followers:", f"{st['followers']:,}"))
     return rows
 
 
