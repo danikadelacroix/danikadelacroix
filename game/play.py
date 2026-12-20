@@ -70,9 +70,9 @@ def link(pid, token):
 def render(state):
     p = PROMPTS[state["current"]]
     out = ["### Guess the next token", "",
-           "A language model's whole job is predicting the next token. Can you? "
-           "Pick the token that really follows this prefix; the game runs on GitHub issues "
-           "and the README updates within a minute.", "",
+           "Predicting the next token is a language model's entire job. Your turn. "
+           "Click the token that really comes next; your guess opens an issue, a bot scores it, "
+           "and this README updates within a minute.", "",
            f"> **{p['prefix']}** ▁", "",
            "| " + " | ".join(f"[`{o}`]({link(p['id'], o)})" for o in p["options"]) + " |",
            "|" + "---|" * len(p["options"])]

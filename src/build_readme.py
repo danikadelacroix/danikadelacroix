@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill the marker blocks in README.md and AGENTS.md from src/stats.json."""
+"""Fill the live-stats block in AGENTS.md from src/stats.json."""
 
 import json
 import re
@@ -18,13 +18,6 @@ def replace_block(text, marker, body):
 
 def main():
     st = json.loads((HERE / "stats.json").read_text())
-    recent = [r for r in st["recent"] if r["description"]][:6]
-    lines = ["### Recently pushed", ""]
-    for r in recent:
-        lines.append(f"- [{r['name']}]({r['url']}) · {r['pushed_at']}  \n  {r['description']}")
-    readme = ROOT / "README.md"
-    readme.write_text(replace_block(readme.read_text(), "recent", "\n".join(lines)))
-
     stats = [
         f"- Public repositories: {st['repos']}",
         f"- Commits (all time, public): {st['commits_total']:,}",
@@ -34,7 +27,7 @@ def main():
     ]
     agents = ROOT / "AGENTS.md"
     agents.write_text(replace_block(agents.read_text(), "stats", "\n".join(stats)))
-    print("README.md and AGENTS.md updated")
+    print("AGENTS.md updated")
 
 
 if __name__ == "__main__":
