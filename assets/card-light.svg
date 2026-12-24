@@ -24,7 +24,7 @@
 <text y="69.0" class="t"><tspan x="281.4" fill="#40a02b">anushka</tspan><tspan x="336.0" fill="#9ca0b0">@</tspan><tspan x="343.8" fill="#40a02b">github</tspan><tspan x="390.6" fill="#4c4f69"> </tspan><tspan x="398.4" fill="#9ca0b0">───────────────────────────────────────────</tspan></text>
 <text y="86.0" class="t"><tspan x="281.4" fill="#1e66f5">Host:</tspan><tspan x="320.4" fill="#4c4f69"> </tspan><tspan x="328.2" fill="#9ca0b0">···································</tspan><tspan x="601.2" fill="#4c4f69"> </tspan><tspan x="609.0" fill="#4c4f69">Bengaluru, India</tspan></text>
 <text y="103.0" class="t"><tspan x="281.4" fill="#1e66f5">Kernel:</tspan><tspan x="336.0" fill="#4c4f69"> </tspan><tspan x="343.8" fill="#9ca0b0">············</tspan><tspan x="437.4" fill="#4c4f69"> </tspan><tspan x="445.2" fill="#4c4f69">AI systems · agents · RAG · LLM infra</tspan></text>
-<text y="120.0" class="t"><tspan x="281.4" fill="#1e66f5">Uptime:</tspan><tspan x="336.0" fill="#4c4f69"> </tspan><tspan x="343.8" fill="#9ca0b0">·······················</tspan><tspan x="523.2" fill="#4c4f69"> </tspan><tspan x="531.0" fill="#4c4f69">2 years, 9 months, 26 days</tspan></text>
+<text y="120.0" class="t"><tspan x="281.4" fill="#1e66f5">Uptime:</tspan><tspan x="336.0" fill="#4c4f69"> </tspan><tspan x="343.8" fill="#9ca0b0">·······················</tspan><tspan x="523.2" fill="#4c4f69"> </tspan><tspan x="531.0" fill="#4c4f69">2 years, 9 months, 27 days</tspan></text>
 <text y="137.0" class="t"><tspan x="281.4" fill="#1e66f5">Shell:</tspan><tspan x="328.2" fill="#4c4f69"> </tspan><tspan x="336.0" fill="#9ca0b0">····························</tspan><tspan x="554.4" fill="#4c4f69"> </tspan><tspan x="562.2" fill="#4c4f69">Python</tspan><tspan x="609.0" fill="#9ca0b0">, </tspan><tspan x="624.6" fill="#4c4f69">FastAPI</tspan><tspan x="679.2" fill="#9ca0b0">, </tspan><tspan x="694.8" fill="#4c4f69">React</tspan></text>
 <text y="154.0" class="t"><tspan x="281.4" fill="#1e66f5">Solver:</tspan><tspan x="336.0" fill="#4c4f69"> </tspan><tspan x="343.8" fill="#9ca0b0">··································</tspan><tspan x="609.0" fill="#4c4f69"> </tspan><tspan x="616.8" fill="#4c4f69">OR-Tools CP-SAT</tspan></text>
 <text y="171.0" class="t"><tspan x="281.4" fill="#1e66f5">Models:</tspan><tspan x="336.0" fill="#4c4f69"> </tspan><tspan x="343.8" fill="#9ca0b0">····························</tspan><tspan x="562.2" fill="#4c4f69"> </tspan><tspan x="570.0" fill="#4c4f69">Claude</tspan><tspan x="616.8" fill="#9ca0b0">, </tspan><tspan x="632.4" fill="#4c4f69">Qwen2.5 (DPO)</tspan></text>
@@ -45,5 +45,5 @@
 <rect x="398.4" y="379.0" width="23.4" height="13.6" fill="#1e66f5"/>
 <rect x="421.8" y="379.0" width="23.4" height="13.6" fill="#8839ef"/>
 <rect x="445.2" y="379.0" width="23.4" height="13.6" fill="#ea76cb"/>
-<text y="419" class="t"><tspan x="578.0" fill="#9ca0b0">refreshed 2026-12-23</tspan></text>
+<text y="419" class="t"><tspan x="578.0" fill="#9ca0b0">refreshed 2026-12-24</tspan></text>
 </svg>
