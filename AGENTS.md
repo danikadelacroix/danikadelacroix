@@ -52,11 +52,11 @@
 ## 4. Live stats
 
 <!-- stats starts -->
-- Public repositories: 20
-- Commits (all time, public): 359
-- Contributions in the last 365 days: 295
-- Languages by bytes: Python 82%, TypeScript 12%, CSS 3%, HTML 1%, Jupyter Notebook 1%
-- Last refreshed: 2026-12-25T10:39:17+00:00
+- Public repositories: 10
+- Commits (all time, public): 292
+- Contributions in the last 365 days: 310
+- Languages by bytes: Python 83%, TypeScript 12%, CSS 2%, JavaScript 1%, HTML 0%
+- Last refreshed: 2026-12-26T09:45:44+00:00
 <!-- stats ends -->
 
 ## 5. Not documented here
