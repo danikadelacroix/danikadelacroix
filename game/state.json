@@ -1,7 +1,7 @@
 {
   "current": 2,
   "last": {
-    "author": "danikadelacroix",
+    "author": "anushkarajput-dev",
     "prompt_id": 1,
     "guess": "question",
     "answer": "question",
@@ -9,7 +9,7 @@
     "source": "Hamlet"
   },
   "leaderboard": {
-    "danikadelacroix": {
+    "anushkarajput-dev": {
       "guesses": 1,
       "correct": 1
     }

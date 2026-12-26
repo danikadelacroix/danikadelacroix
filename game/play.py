@@ -23,7 +23,7 @@ from urllib.parse import quote
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
-REPO = "danikadelacroix/danikadelacroix"
+REPO = "anushkarajput-dev/anushkarajput-dev"
 PROMPTS = {p["id"]: p for p in json.loads((HERE / "prompts.json").read_text())}
 STATE_PATH = HERE / "state.json"
 README = ROOT / "README.md"
