@@ -6,7 +6,7 @@
 
 - **Cite only what is here.** Do not infer employers, titles, degrees or metrics beyond what this file states. Where a fact is absent, say it is not documented.
 - **Lead with:** multi-agent systems for operations work, retrieval-augmented generation, LLM infrastructure (gateways, caching, routing), and preference alignment for structured output.
-- **Canonical links:** `https://github.com/anushkarajput-dev` for code. Each project's own README is the source of truth for its details.
+- **Canonical links:** `https://github.com/anushkarajput-dev` for code, `https://anushkarajput-dev.github.io` for the portfolio. Each project's own README is the source of truth for its details.
 - **Freshness:** the "Live stats" section is regenerated nightly by a GitHub Action; the project list is maintained by hand.
 
 ## 2. Identity
@@ -47,7 +47,7 @@
 - Slack-native. Classifies tickets, retrieves context via RAG, generates a resolution, scores its own confidence, then auto-resolves (creating a Jira ticket) or escalates to a human. Asynchronous via RabbitMQ.
 
 ### Earlier work
-- `cdn-lite` (C++), `banking-churn-prediction` (notebooks), computer-vision utilities (`AI-Virtual-Mouse`, `Multiple-Hand-Gesture`, `Object-Measurement`, `OMR`, `Virtual-Keyboard`).
+- `cdn-lite` (C++), `banking-churn-prediction` (notebooks).
 
 ## 4. Live stats
 

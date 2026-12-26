@@ -30,7 +30,7 @@ Last move: **@anushkarajput-dev** guessed right on *To be, or not to be, that is
 │  Status    Open                                          │
 └──────────────────────────────────────────────────────────┘
 ```
-[Accept quest](https://www.linkedin.com/in/anushka-rajput-ba7b942a2) · or read on first, no pressure
+[Accept quest](https://www.linkedin.com/in/anushkarajput-dev/) · [Explore the map](https://anushkarajput-dev.github.io): my portfolio, a neon Bengaluru you drive in an auto-rickshaw · or read on first, no pressure
 
 ## For humans
 
